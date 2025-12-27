@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@600;800&family=Montserrat:wght@300;600;900&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  color:white;
+  overflow:hidden;
+  background:#030014;
+  font-family:'Montserrat',sans-serif;
+}
+
+/* ---------- COMMON LAYOUT ---------- */
+
+.fade-in{ animation:fade 1.2s ease; }
+@keyframes fade{ from{opacity:0} to{opacity:1} }
+
+.container{width:80%;margin:auto;text-align:center;margin-top:8vh;}
+
+.tagline{width:70%;margin:20px auto;opacity:.9;}
+
+.nick{
+  background:linear-gradient(45deg,#ff4fcf,#ffd1ff);
+  -webkit-background-clip:text;
+  color:transparent;
+  font-weight:900;
+}
+
+/* ---------- TITLES ---------- */
+
+.lux-title{
+  font-family:'Cinzel';
+  font-size:48px;
+  text-align:center;
+  margin-top:10vh;
+  animation:royalGlow 3s infinite alternate;
+}
+
+@keyframes royalGlow{
+  from{ text-shadow:0 0 12px #ff7bd6,0 0 25px #ff2d75; }
+  to{ text-shadow:0 0 35px #ffd8ff,0 0 65px #ff2d75; }
+}
+
+.signature{
+  font-family:'Great Vibes';
+  font-size:38px;
+  text-align:center;
+  margin-top:6px;
+  color:#ffc7ff;
+}
+
+/* ---------- BUTTON ---------- */
+
+.btn{
+  padding:14px 34px;
+  border-radius:40px;
+  border:none;
+  background:white;
+  color:#ff2d75;
+  font-weight:900;
+  font-size:17px;
+  cursor:pointer;
+  margin-top:28px;
+  transition:.35s;
+}
+
+.btn:hover{
+  transform:scale(1.12);
+  box-shadow:0 0 26px #ffb1ec;
+}
+
+/* ---------- MUSIC BUTTON ---------- */
+
+.music-btn{
+  position:fixed;
+  top:18px;
+  right:18px;
+  padding:10px 16px;
+  border-radius:30px;
+  border:none;
+  font-weight:800;
+  cursor:pointer;
+}
+
+/* ---------- HEART + SPARKLE FALL ---------- */
+
+.faller{
+  position:fixed;
+  top:-10px;
+  font-size:20px;
+  animation:fall linear forwards;
+  opacity:.95;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(115vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+/* ---------- FIREWORKS CANVAS ---------- */
+
+#fireworks{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+}
+
+/* ---------- PAGE BACKGROUNDS ---------- */
+
+.page-one{
+  background:radial-gradient(circle,#2a0060,#080015,#000);
+}
+
+.page-two{
+  background:linear-gradient(#16003b,#4a03a0,#7b14ff);
+  text-align:center;
+}
+
+.page-three{
+  background:linear-gradient(#010610,#13195a,#4c1d95);
+  text-align:center;
+}
+
+/* ---------- ENVELOPE ---------- */
+
+.envelope-wrapper{margin-top:60px;}
+
+.envelope{
+  width:300px;
+  height:185px;
+  margin:auto;
+  border-radius:10px;
+  background:#ffe1ec;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 0 28px #ff9edc;
+  animation:breathe 2.5s infinite;
+}
+
+@keyframes breathe{50%{transform:scale(1.03);} }
+
+.flap{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:#ffb4d8;
+  transform-origin:top;
+  transition:.9s;
+}
+
+.letter{
+  position:absolute;
+  width:92%;
+  left:4%;
+  top:105%;
+  background:white;
+  color:#333;
+  padding:18px;
+  border-radius:8px;
+  transition:1.1s;
+  box-shadow:0 0 15px #ffb6e8;
+}
+
+.seal{
+  margin-top:25px;
+  display:inline-block;
+  padding:14px 26px;
+  border-radius:50px;
+  background:linear-gradient(45deg,#ff2d75,#ff7ace);
+  font-weight:900;
+  cursor:pointer;
+  animation:pulse 1.6s infinite;
+}
+
+@keyframes pulse{
+  0%{box-shadow:0 0 10px #ff71c9;}
+  100%{box-shadow:0 0 26px #ff9ae9;}
+}
+
+/* OPENED LETTER */
+
+.open .flap{ transform:rotateX(180deg); }
+.open .letter{ top:8%; }
+
+/* ---------- FINAL PAGE ---------- */
+
+.love-text{
+  font-family:'Cinzel';
+  font-size:52px;
+  margin-top:18vh;
+  animation:neon 2.2s infinite;
+}
+
+@keyframes neon{
+  0%{text-shadow:0 0 10px #ff4fd8;}
+  100%{text-shadow:0 0 36px #ffc6ff;}
+}
+
+.float-soft{
+  width:70%;
+  margin:24px auto;
+  opacity:.9;
+  animation:drift 8s infinite alternate;
+}
+
+@keyframes drift{to{transform:translateY(-12px);} }
